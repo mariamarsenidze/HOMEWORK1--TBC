@@ -1,0 +1,1 @@
+This is my Git practice project. It contains Git commands such as commit, reset, amend and etc
